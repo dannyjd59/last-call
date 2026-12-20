@@ -16,7 +16,11 @@ Use 64-bit Windows 10 or 11 with Microsoft Edge WebView2 Runtime, .NET Framework
 2. One person chooses **Host game**, enters a call sign and selects **Copy invite** in the briefing.
 3. Send the invitation privately. Friends choose **Join game** and paste the complete link. Everyone readies up and the host starts the case.
 
-Keep the host’s game open. This playtest uses temporary Cloudflare relays. Anyone holding the invitation can try to join. Never post it publicly. The microphone is optional. Use text or pings if you prefer.
+Keep the host’s game open. This playtest uses temporary Cloudflare relays. Anyone holding the invitation can try to join. Never post it publicly. The microphone is optional.
+
+Use **Crew notes** in the briefing to plan a route. Notes are visible to everyone who joins this case. In the field, press **Enter** to write, tap **R** to choose a signal or hold **R** and press **1–5** to signal on the move. Middle-click marks danger at your position.
+
+The game and video contain sudden sounds and changes in light. Under **Settings**, use **Display** to reduce flashes and movement, or **Sound** for captions and volume controls.
 
 Select **Player records** on the title screen to switch between up to four local players and see their five trophies. These records stay with this Windows account through updates. If **Copy invite** selects a field, press **Ctrl+C** to finish copying.
 

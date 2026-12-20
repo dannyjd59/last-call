@@ -92,6 +92,9 @@ dialog video{width:100%;max-height:calc(100dvh - 100px);background:#000}
 dialog button{display:flex;align-items:center;gap:12px;margin:0 0 10px auto;font:17px/1 var(--mono)}
 dialog button span{font:31px/1 Arial,sans-serif}
 body:has(dialog[open]){overflow:hidden}
+@media(max-width:600px){
+  dialog video::cue{font-size:clamp(12px,3.3vw,17px)}
+}
 @media(min-width:2000px){.arrival{min-height:min(93svh,1240px)}}
 @media(max-width:1080px){
   .wrap,header,.intro,.stamp{width:87%}
