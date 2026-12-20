@@ -18,4 +18,6 @@ Use 64-bit Windows 10 or 11 with Microsoft Edge WebView2 Runtime, .NET Framework
 
 Keep the host’s game open. This playtest uses temporary Cloudflare relays. Anyone holding the invitation can try to join. Never post it publicly. The microphone is optional. Use text or pings if you prefer.
 
+Select **Player records** on the title screen to switch between up to four local players and see their five trophies. These records stay with this Windows account through updates. If **Copy invite** selects a field, press **Ctrl+C** to finish copying.
+
 This repository hosts the public download site. Release assets include the installer, its signed update catalog and compressed data. The game handles the catalog and data itself.
